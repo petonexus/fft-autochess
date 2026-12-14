@@ -1,10 +1,10 @@
-name: Report a bug / Relatar um problema
+name: Report a bug
 description: Report an installation or gameplay issue in FFT Auto Chess.
 body:
   - type: input
     id: mod-version
     attributes:
-      label: Mod version / Versão do mod
+      label: Mod version
       description: Enter the version shown in the mod or the name of the downloaded ZIP.
       placeholder: 0.9.0
     validations:
@@ -12,24 +12,24 @@ body:
   - type: textarea
     id: problem
     attributes:
-      label: What happened? / O que aconteceu?
+      label: What happened?
       description: Describe what happened and what you expected to see.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps / Passos para reproduzir
+      label: Steps
       description: If it happened during a match, include the mode, round and commander.
     validations:
       required: true
   - type: textarea
     id: setup
     attributes:
-      label: Setup / Configuração
+      label: Setup
       description: If available, include the Steam Enhanced game build, Reloaded-II version and any other enabled mods.
   - type: textarea
     id: evidence
     attributes:
-      label: Logs or screenshots / Logs ou capturas de tela
+      label: Logs or screenshots
       description: Attach anything that helps show the issue.
