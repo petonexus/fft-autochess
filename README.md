@@ -1,68 +1,61 @@
 # FFT Auto Chess
 
+**Free beta 0.9.0** · Single player · Windows x64 · Steam Enhanced
+
+[Download the beta](https://github.com/petonexus/fft-autochess/releases) · [Discord](https://discord.gg/u2PzeyyVDn) · [Report a bug](https://github.com/petonexus/fft-autochess/issues/new/choose)
+
 [English](#english) · [Español](#español) · [Português do Brasil](#português-do-brasil)
 
-[Releases](https://github.com/petonexus/fft-autochess/releases) · [Discord](https://discord.gg/u2PzeyyVDn) · [Report a bug](https://github.com/petonexus/fft-autochess/issues/new/choose)
+![The shop on Mandalia Plain. A third Grenade is available to combine with the two on the bench.](media/shop.png)
 
 ## English
 
-FFT Auto Chess is a free mod by **petonexus** for FINAL FANTASY TACTICS – The Ivalice Chronicles. Choose a commander, recruit units from Ivalice and build alliances to outlast four rivals in automatic tactical battles.
+I turned **FINAL FANTASY TACTICS – The Ivalice Chronicles** into a single-player auto battler. Pick a commander, recruit from 42 units and scout four AI rivals. Combine three copies to earn a star. Set your formation, press **Ready** and watch it play out on the battlefield.
 
-The first public beta is in preparation.
+### Start playing
 
-Have a question or a build to share? [Talk to petonexus on Discord](https://discord.gg/u2PzeyyVDn) in **#discussion**.
+1. Install the Steam version of **The Ivalice Chronicles** on Windows x64. Use **Enhanced**. Close the game, the mod launcher and Reloaded-II.
+2. [Get the Easy Installer](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/FFT-Auto-Chess-Easy-Installer.exe). It includes the mod. Choose your language, check the Reloaded-II folder and click **Install**. If you already have Reloaded-II, point the installer to that folder.
+3. The first setup needs internet access to fetch and verify missing components from Microsoft and GitHub. Windows may ask to install .NET Desktop 9 or Visual C++. If a restart is requested, restart Windows and run setup again.
+4. Click **Open launcher**, choose **Normal** or **Quick** and click **Play**. Next time, use the **FFT Auto Chess** desktop shortcut. Press **F1** in the shop for help.
 
-### Install and play
+Prefer to set up the dependencies yourself? [Download the manual ZIP](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/fft.autochess-0.9.0.zip), install the [requirements](#dependencies), extract everything and run **FFT Auto Chess.exe**. The automatic source archives only contain this release page and its supporting files.
 
-1. Use the Steam **Enhanced** edition on Windows x64. The beta targets game build `24304444`. Install the dependencies listed below.
-2. Download the FFT Auto Chess ZIP under **Assets** on the Releases page. Close the game and Reloaded-II, then extract the entire ZIP.
-3. Open **FFT Auto Chess.exe**. Select `Reloaded-II.exe` if prompted and click **Install**.
-4. Choose your language, match length and difficulty. **Save** stores your settings. **Play** saves them and starts Auto Chess.
-5. Next time, open **FFT Auto Chess** from your desktop.
-
-Finish your match before updating. To resume a match, use the same build and match settings.
+Your local match save is separate from the FFT campaign. **Finish your match before updating.** Use the Easy Installer again to repair or uninstall. Shared dependencies and local saves stay on your PC.
 
 ## Español
 
-FFT Auto Chess es un mod gratuito de **petonexus** para FINAL FANTASY TACTICS – The Ivalice Chronicles. Elige un comandante, recluta unidades de Ivalice y forma alianzas para superar a cuatro rivales en batallas tácticas automáticas.
+Elige un comandante, recluta entre 42 unidades y observa a tus cuatro rivales controlados por la IA. Combina tres copias para ganar una estrella. Coloca a tu equipo y confirma la formación para que luche automáticamente.
 
-La primera beta pública está en preparación.
+1. Usa la edición **Enhanced** de Steam en Windows x64. Cierra FFT, el lanzador del mod y Reloaded-II.
+2. [Descarga el instalador](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/FFT-Auto-Chess-Easy-Installer.exe). Selecciona el idioma, comprueba la carpeta de Reloaded-II y pulsa **Instalar**. Ya incluye el mod. La primera instalación necesita internet para descargar y verificar los componentes que falten.
+3. Si Windows pide reiniciar, hazlo y vuelve a abrir el instalador. Pulsa **Abrir lanzador**, elige **Normal** o **Quick** y empieza la partida. Después puedes usar el acceso directo del escritorio.
 
-¿Tienes alguna pregunta o quieres compartir tu equipo? [Habla con petonexus en Discord](https://discord.gg/u2PzeyyVDn) en **#discussion**.
-
-### Instalar y jugar
-
-1. Usa la edición **Enhanced** de Steam en Windows x64. La beta está diseñada para la versión `24304444` del juego. Instala las dependencias indicadas al final de esta página.
-2. Descarga el ZIP de FFT Auto Chess en **Assets** de la página Releases. Cierra el juego y Reloaded-II y extrae todo el ZIP.
-3. Abre **FFT Auto Chess.exe**. Si se te solicita, selecciona `Reloaded-II.exe` y pulsa **Install**.
-4. Elige el idioma, la duración de la partida y la dificultad. **Save** guarda tus ajustes. **Play** los guarda e inicia Auto Chess.
-5. Para volver a jugar, abre **FFT Auto Chess** desde el escritorio.
-
-Termina la partida antes de actualizar. Para reanudarla, usa la misma versión y los mismos ajustes de partida.
+Para una instalación manual, instala las [dependencias](#dependencies), extrae todo el [ZIP](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/fft.autochess-0.9.0.zip) y ejecuta **FFT Auto Chess.exe**. La partida se guarda por separado de la campaña. **Termina la partida antes de actualizar.**
 
 ## Português do Brasil
 
-FFT Auto Chess é um mod gratuito de **petonexus** para FINAL FANTASY TACTICS – The Ivalice Chronicles. Escolha um comandante, recrute unidades de Ivalice e monte alianças para superar quatro rivais em batalhas táticas automáticas.
+Escolha um comandante, recrute entre 42 unidades e espie a formação de quatro rivais controlados pela IA. Combine três cópias para ganhar uma estrela. Posicione o time e confirme a formação para assistir à batalha automática.
 
-A primeira beta pública está em preparação.
+1. Use a edição **Enhanced** da Steam no Windows x64. Feche o jogo, o launcher do mod e o Reloaded-II.
+2. [Baixe o instalador](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/FFT-Auto-Chess-Easy-Installer.exe). Escolha o idioma, confira a pasta do Reloaded-II e clique em **Instalar**. O mod já está incluído. Na primeira instalação, é preciso ter internet para baixar e verificar os componentes que faltam.
+3. Se o Windows pedir para reiniciar, reinicie e abra o instalador de novo. Clique em **Abrir launcher**, escolha **Normal** ou **Quick** e inicie a partida. Depois, use o atalho na área de trabalho.
 
-Tem uma dúvida ou quer mostrar sua formação? [Fale com petonexus no Discord](https://discord.gg/u2PzeyyVDn) em **#discussion**.
+Para instalar manualmente, instale as [dependências](#dependencies), extraia todo o [ZIP](https://github.com/petonexus/fft-autochess/releases/download/v0.9.0-beta/fft.autochess-0.9.0.zip) e abra **FFT Auto Chess.exe**. A partida fica salva separadamente da campanha. **Termine a partida antes de atualizar.**
 
-### Instalar e jogar
+## Dependencies
 
-1. Use a edição **Enhanced** da Steam no Windows x64. A beta foi desenvolvida para o build `24304444` do jogo. Instale as dependências listadas abaixo.
-2. Baixe o ZIP do FFT Auto Chess em **Assets** na página de Releases. Feche o jogo e o Reloaded-II e extraia todo o ZIP.
-3. Abra **FFT Auto Chess.exe**. Se necessário, selecione `Reloaded-II.exe` e clique em **Install**.
-4. Escolha o idioma, a duração da partida e a dificuldade. **Save** grava as configurações. **Play** salva e inicia o Auto Chess.
-5. Para jogar de novo, abra **FFT Auto Chess** na área de trabalho.
-
-Termine a partida antes de atualizar. Para continuar uma partida, use a mesma compilação e as mesmas configurações da partida.
-
-## Dependencies · Dependencias · Dependências
+For manual setup · Instalación manual · Instalação manual
 
 - [.NET 9 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/download/dotnet/9.0)
 - [Reloaded-II](https://github.com/Reloaded-Project/Reloaded-II/releases)
 - [FFT IVC Mod Loader](https://github.com/Nenkai/fftivc.utility.modloader/releases)
-- [FaithFramework 2.2.1](https://github.com/Nenkai/FaithFramework/releases/tag/2.2.1) · [2.2.1-fix40](https://github.com/petonexus/FaithFramework/tree/2.2.1-fix40) comes with FFT Auto Chess · Corrección incluida · Correção incluída
+- [FaithFramework 2.2.1](https://github.com/Nenkai/FaithFramework/releases/tag/2.2.1) · [Startup fix 2.2.1-fix40](https://github.com/petonexus/FaithFramework/tree/2.2.1-fix40) included · Corrección incluida · Correção incluída
+
+## Feedback
+
+Which unit should I add next? [Talk to me on Discord](https://discord.gg/u2PzeyyVDn) in **#discussion**. For a bug report, [open an issue](https://github.com/petonexus/fft-autochess/issues/new/choose) with your game build, mod version, round and steps to reproduce it.
 
 [More mods · Más mods · Mais mods](https://www.trailsvr.pro) · [Ko-fi](https://ko-fi.com/petonexus)
+
+Unofficial fan project by **petonexus**. Game and gameplay images © SQUARE ENIX. The included FaithFramework fix retains Nenkai’s MIT license.
