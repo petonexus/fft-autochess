@@ -16,6 +16,8 @@
 
 <!-- List confirmed issues and any available workarounds. -->
 
-## Report a bug
+## Questions and bug reports
+
+[Talk to petonexus on Discord](https://discord.gg/u2PzeyyVDn) in **#discussion** for help with setup or feedback on the beta.
 
 [Open an issue](https://github.com/petonexus/fft-autochess/issues/new/choose) with the mod version, the game build and the steps that led to the problem.
